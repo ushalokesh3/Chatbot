@@ -1,0 +1,12 @@
+fastapi==0.95.2
+uvicorn==0.22.0
+python-multipart==0.0.6
+pydantic==1.10.12
+langchain==0.0.401
+chromadb==0.3.30
+openai==1.27.0
+python-dotenv==1.0.0
+redis==4.6.0
+aiofiles==23.1.0
+PyJWT==2.8.0
+httpx==0.24.1
